@@ -1,5 +1,5 @@
 homepage: "https://antibotarmor.com"
 documentation: "https://antibotarmor.com/docs.html"
 versions:
-  - sha: 60685685a0829a7e43f4db11d7479e59080292ab
+  - sha: 9fd0c317988291dc0bedea26fc23b4bb2aebebd8
     changeNotes: "Initial release of Antibot Armor Pro Pre-Pixel Edge & Consent Gate Variable for Web GTM."
